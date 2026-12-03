@@ -161,7 +161,8 @@ Precio mínimo
 
 ### 5.2. Escenarios de prueba
 
-<img width="2720" height="1960" alt="diagrama_objetos_almacen_obras" src="https://github.com/user-attachments/assets/e74a2aba-fa23-4426-9c78-24e1526a00c6" />
+<img width="2720" height="3000" alt="uml_subasta_obras_arte_3fn" src="https://github.com/user-attachments/assets/a61e9345-d6d6-40ed-82c1-750c5502c09d" />
+
 
 ## 6. Matrices de trazabilidad
 
