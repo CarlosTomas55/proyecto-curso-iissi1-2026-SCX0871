@@ -179,17 +179,26 @@ Precio mínimo
 ## 7. Modelo relacional en 3FN
 
 - Relaciones obtenidas al aplicar la transformación del modelo conceptual.
+
+
 -Usuario(!id, #email, contraseña)
+
 -Empleado(!id, #@usuarioId, salario)
+
 -Visitante(!id, #@usuarioId, nombre, fechaNacimiento)
+
 
 -TipoObraArte(!id, #nombre)
 
+
 -Almacen(!id, nombre, ubicacion, capacidad, @empleadoId)
+
 -Galeria(!id, nombre, ubicacion, fechaExposicion, @tipoId)
+
 -Subasta(!id, fechaInicio, fechaFin, precioMinimo)
 
 -ObraArte(!id, titulo, fechaCreacion, @tipoId, @almacenId, @galeriaId, @subastaId)
+
 -Puja(!id, precio, fecha, @visitanteId, @obraId)
 
 ### 7.1.  Justificación de la estrategia de transformación de jerarquías
