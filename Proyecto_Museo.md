@@ -181,25 +181,25 @@ Precio mínimo
 - Relaciones obtenidas al aplicar la transformación del modelo conceptual.
 
 
--Usuario(!id, #email, contraseña)
+Usuario(!id, #email, contraseña)
 
--Empleado(!id, #@usuarioId, salario)
+Empleado(!id, #@usuarioId, salario)
 
--Visitante(!id, #@usuarioId, nombre, fechaNacimiento)
-
-
--TipoObraArte(!id, #nombre)
+Visitante(!id, #@usuarioId, nombre, fechaNacimiento)
 
 
--Almacen(!id, nombre, ubicacion, capacidad, @empleadoId)
+TipoObraArte(!id, #nombre)
 
--Galeria(!id, nombre, ubicacion, fechaExposicion, @tipoId)
 
--Subasta(!id, fechaInicio, fechaFin, precioMinimo)
+Almacen(!id, nombre, ubicacion, capacidad, @empleadoId)
 
--ObraArte(!id, titulo, fechaCreacion, @tipoId, @almacenId, @galeriaId, @subastaId)
+Galeria(!id, nombre, ubicacion, fechaExposicion, @tipoId)
 
--Puja(!id, precio, fecha, @visitanteId, @obraId)
+Subasta(!id, fechaInicio, fechaFin, precioMinimo)
+
+ObraArte(!id, titulo, fechaCreacion, @tipoId, @almacenId, @galeriaId, @subastaId)
+
+Puja(!id, precio, fecha, @visitanteId, @obraId)
 
 ### 7.1.  Justificación de la estrategia de transformación de jerarquías
 
