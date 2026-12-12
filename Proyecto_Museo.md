@@ -187,13 +187,13 @@ Precio mínimo
 
 -- Visitante(!id, #@usuarioId, nombre, fechaNacimiento)
 
--- Almacen(!id, nombre, ubicacion, capacidad, @obraId)
+-- Almacen(!id, nombre, ubicacion, capacidad, @empleadoId)
 
--- Galeria(!id, nombre, ubicacion, fechaExposicion, tipo, @obraId)
+-- Galeria(!id, nombre, ubicacion, fechaExposicion, tipo, #(id, tipo))
 
--- Subasta(!id, fechaInicio, fechaFin, precioMinimo, @obraId)
+-- Subasta(!id, fechaInicio, fechaFin, precioMinimo)
 
--- ObraArte(!id, titulo, fechaCreacion, tipo, #(id, tipo))
+-- ObraArte(!id, titulo, fechaCreacion, tipo, @almacenId, @galeriaId, @subastaId)
 
 -- Puja(!id, @visitanteId, @obraId, precio, fecha, #(visitanteId, obraId, fecha))
 
