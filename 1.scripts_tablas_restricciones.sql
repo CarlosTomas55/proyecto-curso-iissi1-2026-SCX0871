@@ -34,7 +34,8 @@ CREATE OR REPLACE TABLE Visitantes(
 	); 
 	
 CREATE OR REPLACE TABLE ObrasArte(
-	id INT PRIMARY KEY AUTO_INCREMENT, 
+	id INT PRIMARY KEY AUTO_INCREMENT,
+	titulo VARCHAR(255) NOT NULL,
 	fechaCreacion DATE NOT NULL,
 	tipo ENUM ('Cuadro','Escultura') NOT NULL
 	);
