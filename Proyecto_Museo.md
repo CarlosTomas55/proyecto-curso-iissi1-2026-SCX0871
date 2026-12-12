@@ -1,3 +1,4 @@
+<img width="2720" height="1960" alt="diagrama_objetos_almacen_obras" src="https://github.com/user-attachments/assets/7491c7e0-b21a-4a7f-9170-2c641caeca58" />
 # Museo Bellas Artes
 
 ## Miembros del grupo L7-DF-5
@@ -161,8 +162,7 @@ Precio mínimo
 
 ### 5.2. Escenarios de prueba
 
-
-
+<img width="2720" height="1960" alt="diagrama_objetos_almacen_obras" src="https://github.com/user-attachments/assets/a5ee4318-5aec-49a9-b7b9-e875c36a7918" />
 
 ## 6. Matrices de trazabilidad
 
