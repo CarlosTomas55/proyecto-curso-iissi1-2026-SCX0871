@@ -157,11 +157,11 @@ Precio mínimo
 
 ### 5.1. Diagramas de clases UML
 
-<img width="2720" height="2720" alt="modelo_conceptual_subastas_obras_arte" src="https://github.com/user-attachments/assets/c3ec88b3-4472-4a1b-b858-9e2e550ad67a" />
+<img width="2720" height="3000" alt="uml_subasta_obras_arte_3fn" src="https://github.com/user-attachments/assets/a61e9345-d6d6-40ed-82c1-750c5502c09d" />
 
 ### 5.2. Escenarios de prueba
 
-<img width="2720" height="3000" alt="uml_subasta_obras_arte_3fn" src="https://github.com/user-attachments/assets/a61e9345-d6d6-40ed-82c1-750c5502c09d" />
+
 
 
 ## 6. Matrices de trazabilidad
