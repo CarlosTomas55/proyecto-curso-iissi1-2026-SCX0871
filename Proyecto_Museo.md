@@ -141,8 +141,9 @@ Precio mínimo
 - RN-01: No se puede superar la capacidad que un almacén puede almacenar obras de arte
 - RN-02: Una obra no puede estar en un almacén y en una galería al mismo tiempo 
 - RN-03: Una galería expone obras de arte del mismo tipo 
-- RN-04: El precio de la puja del visitante deber ser mayor a la mitad de la anterior puja 
-- RN-05: El precio de la puja debe ser mayor al precio mínimo de la subasta. 
+- RN-04: El precio de la puja del visitante deber ser mayor a la anterior puja más la mitad de la anterior puja 
+- RN-05: El precio de la puja debe ser mayor al precio mínimo de la subasta.
+- RN-06: Solo puede haber una obra de arte en una subasta si esa obra de arte está en el almacén
 
 
 ### 4.2. Mapa de historias de usuario (opcional)
