@@ -212,3 +212,9 @@ La restricción incompleta significa que puede existir un usuario que no sea ni 
 Estrategia elegida: una tabla por clase
 
 Se ha transformado la jerarquía creando una tabla para la superclase y una tabla para cada subclase. Cada subclase tiene su propia clave primaria (id) y una clave foránea usuarioId hacia Usuario(id), definida además como única (UNIQUE).
+
+Usuario(!id, #email, contraseña)
+
+Empleado(!id, #@usuarioId, salario)
+
+Visitante(!id, #@usuarioId, nombre, fechaNacimiento)
