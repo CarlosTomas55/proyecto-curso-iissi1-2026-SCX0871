@@ -199,6 +199,16 @@ Precio mínimo
 
 ### 7.1.  Justificación de la estrategia de transformación de jerarquías
 
-- si se identificaron jerarquías en el MC.
+En el modelo conceptual hay una única jerarquía de generalización:
 
-## Referencias
+Superclase: Usuario (atributos email y contraseña).
+
+Subclases: Empleado (atributo salario) y Visitante (atributos nombre y fechaNacimiento).
+
+Restricciones: {incompleta, disjunta}.
+
+La restricción incompleta significa que puede existir un usuario que no sea ni empleado ni visitante. La restricción disjunta significa que un mismo usuario no puede ser empleado y visitante a la vez.
+
+Estrategia elegida: una tabla por clase
+
+Se ha transformado la jerarquía creando una tabla para la superclase y una tabla para cada subclase. Cada subclase tiene su propia clave primaria (id) y una clave foránea usuarioId hacia Usuario(id), definida además como única (UNIQUE).
